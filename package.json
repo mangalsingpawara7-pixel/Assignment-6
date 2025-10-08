@@ -1,0 +1,20 @@
+{
+  "name": "simple-web-server",
+  "version": "1.0.0",
+  "description": "simple web server using node js",
+  "license": "ISC",
+  "author": "mangal",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.10",
+    "package": "^1.0.1"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
